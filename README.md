@@ -2,27 +2,51 @@
 
 A high-speed, vision-guided 3-DOF parallel Delta pick-and-place robot powered by a **Seeed Studio XIAO ESP32-S3 Sense** and **Feetech STS3215** serial bus servos. Designed from scratch in **Onshape** and **KiCad** for automated object detection, inverse-kinematics trajectory execution, and color sorting.
 
+* **3D CAD Source (Onshape):** [View Full Delta Robot Assembly in Onshape] https://cad.onshape.com/documents/e48ed1550289ece1e07c43d6/w/dfb4ee14e30279d17d09e51e/e/f4ab399e66566dbbb251a067?renderMode=0&uiState=6b315d3f029636b1163852bc
+
+## Hardware & PCB Previews
+
+### Full 3D CAD Assembly
+![Full 3D Model](Images/3d-model.png)
+
+### Schematic & 2-Layer Carrier PCB
+![Schematic](Images/schematic.png)
+![2D PCB Layout](Images/pcb-2d.png)
+![3D PCB Render](Images/pcb-3d.png)
+
 ## System Architecture
-* **Mechanical Frame (`cad/`):** Custom 3D-printed 3-arm parallel linkage (`R_BASE = 90 mm`, `R_EFF = 35 mm`, `L_BICEP = 110 mm`, `L_ROD = 240 mm`) supported by three `320 mm` vertical pillars with a centered downward-facing camera mount.
-* **Custom Carrier PCB (`pcb/`):** 2-layer KiCad carrier board integrating dual buck regulation (`12V -> 7.4V` servo rail and `12V -> 5V` logic/gripper rail), half-duplex 1 Mbps serial bus headers, and digital gripper switching.
+* **Mechanical Frame (`CAD/`):** Custom 3D-printed 3-arm parallel linkage (`R_BASE = 90 mm`, `R_EFF = 35 mm`, `L_BICEP = 110 mm`, `L_ROD = 240 mm`) supported by three `320 mm` vertical pillars with a centered downward-facing camera mount.
+* **Custom Carrier PCB (`PCB/`):** 2-layer KiCad carrier board integrating dual buck regulation (`12V -> 7.4V` servo rail and `12V -> 5V` logic/gripper rail), half-duplex 1 Mbps serial bus headers, and digital gripper switching.
 * **Embedded Firmware (`Firmware/`):** Analytical 3D inverse kinematics solver in C++ (`Delta_Robot_Vision.ino`) translating `(X, Y, Z)` camera coordinates into synchronized joint angles.
+
+## Wiring Diagram
+
+| Subsystem / Header | Pin / Signal | Connects To |
+| :--- | :--- | :--- |
+| **J4 (Barrel Jack)** | `12V DC` / `GND` | Main `12V 2A` Power Supply |
+| **J5 / J6 (Buck Headers)** | `VIN_12V` -> `7.4V` / `5V` | Dual LM2596 Buck Converters |
+| **J2 / J3 (XIAO ESP32-S3)** | `5V`, `GND`, `GPIO (SERVO_TX)`, `GPIO (GRIP_CTRL)` | Seeed Studio XIAO ESP32-S3 Sense |
+| **J7, J8, J9 (Servo Ports)** | `GND`, `V_SERVO (7.4V)`, `SERVO_TX` | 3× Feetech STS3215 Serial Bus Servos |
+| **J10 (Gripper Port)** | `GND`, `5V`, `GRIP_CTRL` | 5V Mini Electromagnet End-Effector |
 
 ## Bill of Materials (BOM) — Tier 3 (`< $125 USD` Budget)
 
 | Component | Qty | Supplier | Unit Price (USD) | Total (USD) | Purpose |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [DigiKey](https://digikey.com) | $14.00 | $14.00 | Main MCU + OV2640 vision camera |
+| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Seeed Studio](https://seeedstudio.com) | $14.00 | $14.00 | Main MCU + OV2640 vision camera |
 | **Feetech STS3215 Serial Bus Servo (7.4V)** | 3 | [RobotShop](https://robotshop.com) | $14.00 | $42.00 | 3-DOF arm actuation with position feedback |
 | **Custom 2-Layer Carrier PCB (5 pcs)** | 1 | [JLCPCB](https://jlcpcb.com) | $5.00 | $5.00 | Custom power & servo distribution board |
-| **3D-Printed Structural Parts (14 pcs)** | 1 | [JLCPCB 3D Printing](https://jlcpcb.com) | $18.00 | $18.00 | Base, 3 legs, 3 arms, 6 rods, end-effector |
-| **12V 2A DC Power Supply (5.5×2.1mm)** | 1 | [Amazon](https://amazon.com) | $9.00 | $9.00 | Primary benchtop power input |
-| **LM2596 DC-DC Buck Converter Module** | 2 | [Amazon](https://amazon.com) | $3.00 | $6.00 | Step-down to `7.4V` (servos) & `5V` (ESP32) |
-| **5V Mini Electromagnet (2.5 kg)** | 1 | [Amazon](https://amazon.com) | $7.00 | $7.00 | End-effector pick-and-place gripper |
-| **M3 Ball-Joint Rod Ends + M3 Hardware Kit** | 1 | [Amazon](https://amazon.com) | $11.00 | $11.00 | Parallelogram linkage joints & fasteners |
-| **Estimated Total (Excl. Shipping/Tax)** | — | — | — | **$112.00 USD** | **$13.00 USD buffer under $125 cap** |
+| **3D-Printed Structural Parts (14 pcs)** | 1 | [JLC3DP](https://jlc3dp.com) | $18.00 | $18.00 | Base, 3 legs, 3 arms, 6 rods, end-effector |
+| **12V 2A DC Power Supply (5.5×2.1mm)** | 1 | [Amazon.ca](https://amazon.ca) | $9.00 | $9.00 | Primary benchtop power input |
+| **LM2596 DC-DC Buck Converter Module** | 2 | [Amazon.ca](https://amazon.ca) | $3.00 | $6.00 | Step-down to `7.4V` (servos) & `5V` (ESP32) |
+| **5V Mini Electromagnet (2.5 kg)** | 1 | [Amazon.ca](https://amazon.ca) | $7.00 | $7.00 | End-effector pick-and-place gripper |
+| **M3 Ball-Joint Rod Ends + M3 Hardware Kit** | 1 | [Amazon.ca](https://amazon.ca) | $11.00 | $11.00 | Parallelogram linkage joints & fasteners |
+| **Estimated Shipping & Handling** | — | Combined Carriers | $10.00 | $10.00 | Combined shipping across suppliers |
+| **TOTAL (Incl. Shipping)** | — | — | — | **$122.00 USD** | **$3.00 USD buffer under $125.00 USD cap** |
 
 ## Repository Structure
-* `cad/` — Full Onshape `.STEP` assembly and individual `.STL` files
-* `pcb/` — KiCad schematic, 2-layer PCB layout, and manufacturing Gerber `.zip`
+* `CAD/` — Full Onshape `.STEP` assembly and individual `.STL` files
+* `PCB/` — KiCad project (`.kicad_pro`), schematic (`.kicad_sch`), 2-layer PCB layout (`.kicad_pcb`), and manufacturing Gerber + drill `.zip` (`gerbers.zip`)
 * `Firmware/` — ESP32-S3 C++ inverse kinematics and control code
+* `images/` — 3D CAD, schematic, and PCB layout screenshots
 * `JOURNAL.md` — Synced Hack Club Fabricate engineering log
