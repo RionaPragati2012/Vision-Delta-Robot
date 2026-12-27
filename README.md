@@ -33,8 +33,7 @@ A high-speed, vision-guided 3-DOF parallel Delta pick-and-place robot powered by
 
 | Component | Qty | Supplier | Unit Price (USD) | Total (USD) | Purpose |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Amazon.ca]
-(https://www.amazon.ca/gp/product/B0BYSB66S5/ref=ewc_pr_img_1?smid=ADQ8PPI9HA4SX&th=1) | $20.00 | $20.00 | Main MCU + OV2640/OV5640 vision camera |
+| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Amazon.ca](https://www.amazon.ca/gp/product/B0BYSB66S5/ref=ewc_pr_img_1?smid=ADQ8PPI9HA4SX&th=1) | $20.00 | $20.00 | Main MCU + OV2640/OV5640 vision camera |
 | **Feetech STS3215 Serial Bus Servo (7.4V)** | 3 | [RobotShop Canada](https://ca.robotshop.com/products/feetech-74v-19kg-magnetic-encoding-servo-sts3215-c001) | $18.50 | $55.50 | 3-DOF arm actuation with magnetic feedback (`$25.71 CAD` each) |
 | **Custom 2-Layer Carrier PCB (5 pcs)** | 1 | [JLCPCB](https://jlcpcb.com) | $2.00 | $2.00 | Custom power & servo distribution board |
 | **3D-Printed Structural Parts (14 pcs)** | 1 | [JLC3DP](https://jlc3dp.com) | $10.00 | $10.00 | Base, 3 legs, 3 arms, 6 rods, end-effector |
