@@ -33,7 +33,7 @@ A high-speed, vision-guided 3-DOF parallel Delta pick-and-place robot powered by
 
 | Component | Qty | Supplier | Unit Price (USD) | Total (USD) | Purpose |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Seeed Studio](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html) | $18.90 | $18.90 | Main MCU + OV2640/OV5640 vision camera |
+| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Amazon.ca]([https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html](https://www.amazon.ca/Seeed-Studio-ESP32S3-Sense-Pre-Soldered/dp/B0DRNW6KMG)) | $20.00 | $20.00 | Main MCU + OV2640/OV5640 vision camera |
 | **Feetech STS3215 Serial Bus Servo (7.4V)** | 3 | [RobotShop Canada](https://ca.robotshop.com/products/feetech-74v-19kg-magnetic-encoding-servo-sts3215-c001) | $18.50 | $55.50 | 3-DOF arm actuation with magnetic feedback (`$25.71 CAD` each) |
 | **Custom 2-Layer Carrier PCB (5 pcs)** | 1 | [JLCPCB](https://jlcpcb.com) | $2.00 | $2.00 | Custom power & servo distribution board |
 | **3D-Printed Structural Parts (14 pcs)** | 1 | [JLC3DP](https://jlc3dp.com) | $10.00 | $10.00 | Base, 3 legs, 3 arms, 6 rods, end-effector |
@@ -42,7 +42,7 @@ A high-speed, vision-guided 3-DOF parallel Delta pick-and-place robot powered by
 | **5V Mini Electromagnet (2.5 kg)** | 1 | [Amazon.ca](https://www.amazon.ca/Suction-Electromagnet-Solenoid-Electro-Magnet/dp/B0F4D7CWWN) | $6.48 | $6.48 | End-effector pick-and-place gripper (`$9.00 CAD`) |
 | **M3 Ball-Joint Rod Ends + M3 Hardware Kit** | 1 | [Amazon.ca](https://www.amazon.ca/Holder-Suitable-Crawler-Silver-Accessory/dp/B09WRV6SWR) | $8.75 | $8.75 | Parallelogram linkage joints & fasteners (`$12.16 CAD`) |
 | **Estimated Shipping & Handling** | — | Combined Carriers | $2.00 | $2.00 | Combined shipping across suppliers |
-| **TOTAL (Incl. Shipping)** | — | — | — | **$121.66 USD** | **$3.34 USD buffer under $125.00 USD cap** |
+| **TOTAL (Incl. Shipping)** | — | — | — | **$122.76 USD** | **$2.24 USD buffer under $125.00 USD cap** |
 
 ## Repository Structure
 * `CAD/` — Full Onshape `.STEP` assembly and individual `.STL` files
