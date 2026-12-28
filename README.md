@@ -33,16 +33,16 @@ A high-speed, vision-guided 3-DOF parallel Delta pick-and-place robot powered by
 
 | Component | Qty | Supplier | Unit Price (USD) | Total (USD) | Purpose |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Seeed Studio XIAO ESP32-S3 Sense** | 1 | [Amazon.ca](https://www.amazon.ca/gp/product/B0BYSB66S5/ref=ewc_pr_img_1?smid=ADQ8PPI9HA4SX&th=1) | $20.00 | $20.00 | Main MCU + OV2640/OV5640 vision camera |
-| **Feetech STS3215 Serial Bus Servo (7.4V)** | 3 | [RobotShop Canada](https://ca.robotshop.com/products/feetech-74v-19kg-magnetic-encoding-servo-sts3215-c001) | $18.50 | $55.50 | 3-DOF arm actuation with magnetic feedback (`$25.71 CAD` each) |
-| **Custom 2-Layer Carrier PCB (5 pcs)** | 1 | [JLCPCB](https://jlcpcb.com) | $2.00 | $2.00 | Custom power & servo distribution board |
-| **3D-Printed Structural Parts (14 pcs)** | 1 | [JLC3DP](https://jlc3dp.com) | $10.00 | $10.00 | Base, 3 legs, 3 arms, 6 rods, end-effector |
-| **12V 2A DC Power Supply (5.5×2.1mm)** | 1 | [Amazon.ca](https://www.amazon.ca/SHNITPWR-100V-240V-Converter-5-5x2-5mm-Efficiency/dp/B07SR84V5N) | $7.95 | $7.95 | Primary benchtop power input (`$11.04 CAD`) |
-| **LM2596 DC-DC Buck Converter Module (5-Pack)** | 1 | [Amazon.ca](https://www.amazon.ca/Supply-Converter-Adjustable-Step-Down-1-5-35V/dp/B0C6XPB6FP) | $10.08 | $10.08 | Step-down to `7.4V` (servos) & `5V` (ESP32) (`$14.00 CAD`) |
-| **5V Mini Electromagnet (2.5 kg)** | 1 | [Amazon.ca](https://www.amazon.ca/Suction-Electromagnet-Solenoid-Electro-Magnet/dp/B0F4D7CWWN) | $6.48 | $6.48 | End-effector pick-and-place gripper (`$9.00 CAD`) |
-| **M3 Ball-Joint Rod Ends + M3 Hardware Kit** | 1 | [Amazon.ca](https://www.amazon.ca/Holder-Suitable-Crawler-Silver-Accessory/dp/B09WRV6SWR) | $8.75 | $8.75 | Parallelogram linkage joints & fasteners (`$12.16 CAD`) |
-| **Estimated Shipping & Handling** | — | Combined Carriers | $2.00 | $2.00 | Combined shipping across suppliers |
-| **TOTAL (Incl. Shipping)** | — | — | — | **$122.76 USD** | **$2.24 USD buffer under $125.00 USD cap** |
+| **ESP32-S3-CAM Dev Board (OV5640, N16R8)** | 1 | [Amazon.ca](https://amazon.ca) | $25.79 | $25.79 | Main MCU + OV5640 vision camera (`$36.99 CAD`) |
+| **HTLNUZD MG996R Metal Gear Servo (4-Pack, 180°)** | 1 | [Amazon.ca](https://amazon.ca) | $15.47 | $15.47 | 3-DOF parallel arm actuation (`$22.18 CAD` for 4 pcs) |
+| **Custom 2-Layer Carrier PCB (5 pcs)** | 1 | [JLCPCB](https://jlcpcb.com) | $14.70 | $14.70 | Custom power & servo distribution board (`$14.70 USD`) |
+| **3D-Printed Structural Parts (14 pcs)** | 1 | Local 3D Printer / Library | $0.00 | $0.00 | Printed locally from repo `.STL` files |
+| **12V 2A DC Power Supply (5.5×2.1mm)** | 1 | [Amazon.ca](https://www.amazon.ca/SHNITPWR-100V-240V-Converter-5-5x2-5mm-Efficiency/dp/B07SR84V5N) | $7.70 | $7.70 | Primary benchtop power input (`$11.04 CAD`) |
+| **LM2596 DC-DC Buck Converter Module (5-Pack)** | 1 | [Amazon.ca](https://www.amazon.ca/Supply-Converter-Adjustable-Step-Down-1-5-35V/dp/B0C6XPB6FP) | $9.76 | $9.76 | Step-down to `6V/7.4V` (servos) & `5V` (ESP32) (`$14.00 CAD`) |
+| **uxcell Round Solenoid Electromagnet (DC 5V, 50N)** | 1 | [Amazon.ca](https://amazon.ca) | $16.04 | $16.04 | End-effector pick-and-place gripper (`$23.00 CAD`) |
+| **M3 Ball-Joint Rod Ends + Hardware (10-Pack)** | 1 | [Amazon.ca](https://www.amazon.ca/Holder-Suitable-Crawler-Silver-Accessory/dp/B09WRV6SWR) | $8.48 | $8.48 | Parallelogram linkage joints & fasteners (`$12.16 CAD`) |
+| **Shipping, Customs & Ontario HST (13%)** | — | Amazon.ca + JLCPCB | $19.65 | $19.65 | `$20.09 CAD` Amazon HST + `$5.64 USD` net JLCPCB shipping |
+| **TOTAL (Incl. Shipping & Tax)** | — | — | — | **$117.59 USD** | **$7.41 USD buffer under $125.00 USD Tier 3 cap** |
 
 ## Repository Structure
 * `CAD/` — Full Onshape `.STEP` assembly and individual `.STL` files
