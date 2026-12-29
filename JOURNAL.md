@@ -3,7 +3,7 @@ title: Vision Delta Robot
 github: https://github.com
 description: The 3-DOF Vision-Guided Parallel Delta Robot (Beginner Edition) is a compact, spider-like overhead robotic arm powered by three smart serial servos, lightweight 3D-printed parallelogram linkages, and a plug-and-play camera module to automatically detect, pick, and sort colored objects on your desk. We are building it as an approachable first hardware project that gives you fast, safe wins while uniting custom 3D CAD, a beginner-friendly custom carrier PCB, computer vision, and inverse kinematics—making it a standout piece for your mechatronics portfolio and a great fit for a Hack Club Fabricate Tier 3 grant.
 created_at: 2026-12-07
-total_time: "12h"
+total_time: "15h"
 ---
 
 # Engineering Journal — 3-DOF Vision-Guided Parallel Delta Robot
@@ -134,3 +134,15 @@ Finished routing all 16 nets across F.Cu and B.Cu with zero unrouted connections
 ![](https://fabricate.hackclub-assets.com/80aa372a3f218419d59c191c09e63bf6ac327134aaf31a30ef174017a09af4ef/image-png/Screenshot%202026-12-27%20at%201.01.21%E2%80%AFPM.png)
 
 **Total time spent: 2h**
+
+# December 29, 2026: Final BOM Verification & Shipping the Design
+<!-- fabricate:entry 8477 -->
+
+Completed the final pre-shipment audit for the Vision Delta Robot. Verified direct product links, shipping estimates, and Ontario HST taxes across my Amazon.ca and JLCPCB shopping carts, bringing the complete build to $117.59 USD (comfortably under the $125.00 USD Tier 3 grant cap). Confirmed that all STEP/STL CAD files, KiCad schematic/PCB layouts, drill files, inverse kinematics and OpenCV vision firmware, wiring diagrams, and build screenshots are properly organized in the repository, and officially shipped the project for Hack Club Fabricate review.
+
+![](https://fabricate.hackclub-assets.com/83dee222b27529df1d23e0beda462988cd819a266e49d79b44b13a8d1df40b80/image-png/Screenshot%202026-12-28%20at%205.40.32%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/74e3095a8e8617d790236b1106673c9861179a62f5a480789793e4d0bc6fff5a/image-png/Screenshot%202026-12-28%20at%205.40.51%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/0db82e2ac6013a17b6835379e2ea53250066509891ea5592da37122f5e0f3a14/image-png/Screenshot%202026-12-28%20at%205.41.03%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/446a50f19eac48055d86b8daafcc4c302a2167c42e1435a5e040be289a16961f/image-png/Screenshot%202026-12-28%20at%205.41.32%E2%80%AFPM.png)
+
+**Total time spent: 3h**
